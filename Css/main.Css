@@ -28,7 +28,27 @@ body {
     margin-right: auto;
 }
 
+.special-heading {
+    color: #ebeced;
+    font-size: 100px;
+    text-align: center;
+    font-weight: 800;
+    letter-spacing: -3px;
+    margin: 0;
+
+}
+
+.special-heading+p {
+    text-align: center;
+    margin-top: -30px;
+    font-size: 20px;
+    color: #797979;
+
+}
+
 /* end glople style */
+
+
 /* media query */
 @media (min-width : 760px) {
     .Containr {
@@ -53,6 +73,9 @@ body {
 }
 
 
+
+
+
 /* start header */
 #logo {
     width: 50px;
@@ -68,6 +91,8 @@ header .Containr {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding-bottom: 0px;
+
 }
 
 header.link {
@@ -141,8 +166,8 @@ header .link ul li:not(:last-child) a {
     font-size: 20px;
 }
 
-
 /* end header */
+
 /* graid - templatev-colums : repeat(3,1fr); أعمد متساوية ثلاثة                 */
 
 /* start futsures */
@@ -156,6 +181,7 @@ header .link ul li:not(:last-child) a {
     grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
     /* ليتلائم مع حجم الشاشة العناصر */
     grid-gap: 20px;
+
 
 }
 
@@ -182,5 +208,301 @@ header .link ul li:not(:last-child) a {
 /* end futsures */
 
 
+/* start serveiss*/
+#serviess {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+#serviess .enarContainr {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    grid-gap: 30px;
+    margin-top: 100px;
+}
+
+#serviess .enarContainr .serv {
+    display: flex;
+    margin-bottom: 50px;
+}
+
+#serviess .enarContainr i {
+    color: var(--main-color);
+    flex-basis: 60px;
+
+}
+
+#serviess .enarContainr .text {
+    flex: 1;
+}
+
+#serviess .enarContainr h3 {
+    margin: 0 0 25px;
+}
+
+#serviess .enarContainr p {
+    color: #444;
+    font-weight: 300;
+    line-height: 1.5;
+}
 
 
+#serviess .enarContainr .image {
+    text-align: center;
+    position: relative;
+}
+
+#serviess .enarContainr .image img {
+    width: 250px;
+}
+
+#serviess .enarContainr .image::before {
+    content: "";
+    background-color: var(--secandary-color);
+    width: 100px;
+    height: calc(100% + 100px);
+    position: absolute;
+    right: 0;
+    top: -50px;
+    z-index: -1;
+}
+
+@media(max-width : 1190px) {
+    .image-col {
+        display: none;
+    }
+}
+
+@media(max-width : 760px) {
+    #serviess .enarContainr .serv {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+}
+
+
+
+
+
+/* end serveiss */
+
+/* srart portfolleo */
+#portfollo {
+    padding-top: 60px;
+    padding-bottom: 60px;
+    background-color: rgba(244, 244, 244, 0.992);
+}
+
+#portfollo .enarContainr {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    grid-gap: 30px;
+    margin-top: 100px;
+}
+
+#portfollo .enarContainr img {
+    width: 100%;
+}
+
+#portfollo .enarContainr .fallproject {
+    background-color: white;
+}
+
+#portfollo .enarContainr .info {
+    padding: 20px;
+
+}
+
+#portfollo .enarContainr .info h4 {
+    margin: 0;
+}
+
+#portfollo .enarContainr p {
+    color: #777;
+    line-height: 1.5;
+}
+
+/* end portfolleo */
+
+/* start about */
+
+#about {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+#about .aboutcontenr {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+    margin-bottom: 100px;
+
+}
+
+#about .aboutImages {
+    width: 250px;
+    height: 370px;
+    position: relative;
+    flex-shrink: 0;
+
+}
+
+#about img {
+    width: 250px;
+    height: 370px;
+    display: block;
+    position: relative;
+    z-index: 2;
+}
+
+#about .aboutImages::before {
+    content: "";
+    position: absolute;
+    background-color: #ebeced;
+    width: 100px;
+    height: calc(100% + 80px);
+    top: -40px;
+    left: -20px;
+    z-index: -1;
+
+}
+
+#about .aboutImages::after {
+    content: "";
+    position: absolute;
+    top: -40px;
+    bottom: -40px;
+    right: -150px;
+    width: 120px;
+    height: 260px;
+    border-left: 80px solid var(--main-color);
+    border-bottom: 80px solid var(--main-color);
+    z-index: -1;
+
+}
+
+#about .Containr {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px;
+
+}
+
+/* #about .special-heading {
+    text-align: center;
+    font-size: 100px;
+    margin: 0;
+} */
+#about .text {
+    /* padding-left: 80px; */
+    flex-basis: calc(100% - 500px);
+}
+
+#about .p1 {
+    font-weight: bold;
+    line-height: 2;
+    margin-bottom: 50px;
+}
+
+#about .p2 {
+    line-height: 2;
+    margin-bottom: 50px;
+    color: var(--secandary-color);
+
+}
+
+#about .text hr {
+    width: 50%;
+    border-color: var(--main-color);
+    margin-inline: 0;
+
+}
+
+@media(max-width:990px) {
+
+    #about .aboutImages::after,
+    #about .aboutImages::before {
+        display: none;
+    }
+
+    #about .aboutcontenr {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+
+
+/* start conect */
+#contact {
+    padding-top: 60px;
+    padding-bottom: 60px;
+    background-color: var(--section-background);
+    Opacity: 1;
+
+}
+
+#contact .Info {
+
+    text-align: center;
+    margin-top: 20px;
+}
+
+#contact .lable {
+    font-size: 35px;
+    font-weight: 800;
+    color: var(--secandary-color);
+    letter-spacing: -2px;
+    margin-bottom: 15px;
+}
+
+#contact .link {
+    font-size: 35px;
+    font-weight: 800;
+    color: var(--main-color);
+    text-decoration: none;
+}
+
+#contact .social {
+    font-size: 35px;
+    margin-top: 20px;
+
+}
+
+#contact .social span {
+    margin-right: 15px;
+
+}
+
+#contact .social i {
+    margin-left: 10px;
+    color: var(--secandary-color);
+}
+
+@media(max-width:760px) {
+
+    #contact .lable,
+    #contact .link {
+        font-size: 25px;
+    }
+}
+
+/* end conect */
+
+/* srart footer */
+.footer {
+    background-color: var(--secandary-color);
+    color: white;
+    text-align: center;
+    padding: 30px 10px;
+    font-size: 18px;
+}
+
+.footer span {
+    font-weight: bold;
+    color: var(--main-color);
+}
+
+/* end footer */
